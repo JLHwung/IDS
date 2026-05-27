@@ -1,54 +1,54 @@
-﻿*** DRAFT IDS FILE FOR UNICODE 17.0  ***
-*** IN PROGRESS ***
-*** 2025-07-07 ***
-
-Q: 月⺼
-
-U+4EE4	令	^⿱⿵𠆢丶龴$(G[P][V][U][B])	^⿱⿵𠆢一龴$(H[M]TPV)	^⿱⿵𠆢一𰆊$(JK[S])
-⿱⿵𠆢丶龴一龴一𰆊
-
-U+6BB3	殳	^⿱𠘧又$(GHTP[B])	^⿱几又$(JK)
-
-龜
-氐	⿱氏一
-
-U+4E38	丸	^⿻九丶$(GJKPV)	^⿵九丶$(HT)
-
-U+81FE	臾	^⿻臼𦥑人$(GHTKP)	^⿻𦥑人$(J)
-U+26954	𦥔	^⿻臼丨$(G)	^⿻𦥑丨$(T)
-
-U+81FF	臿	^⿶臼千$(GKP)	^⿶臼干$(HTJ)
-U+8200	舀	^⿱爫臼$(GHTKP)	^⿱爪臼$(J)
-
-U+81F4	致	^⿰至攵$(GJKPV)	^⿰至夂$(HT)	*U+81F4(HT)=U+26936(GV);U+81F4(GJKV)=U+26936(T)
-U+26936	𦤶	^⿰至夂$(GV)	^⿰至攵$(T)	*U+26936(GV)=U+81F4(HT);U+26936(T)=U+81F4(GJKV)
-
-
-U+83EF	華	^⿱艹{62}$(GHTJKPV)
-U+6761	条	^⿱夂木$(GHTJKP)
-
-Add CJK Compats
-
-Keep (Z) as aids discoverability
-Put (Y) first !!!
-
-36,412 Q sources added:
-	32,058 added unchecked to characters with only one glyph form
-	4,354 characters with multiple glyph forms to be checked (marked with '?')
-	Should be 36,422 (11 CJK comp. chars?)
-
-Keep [..] virtual forms for radicals with no separately encoded forms, e.g.
-U+7FBD	羽	^⿰习习$(GH[M]TJV[U][B])	^⿰⿹𠃌𰀪⿹𠃌𰀪$([J]KP[V][S])
-U+8279	艹	^⿻一⿰丨丨$(GJ)	^⿰十十$(HTK)
-U+8FB6	辶	^辶$(GHTJK)
-
-
-Where one source ref only is anomalous ...
-
-Remove some/most/all of the {n} refs where no longer required:
-
-e.g. {13} => ㇯虍七 (⿸⿰丿⿱⺊乛七 for 虍 only)
-
+﻿# *** DRAFT IDS FILE FOR UNICODE 17.0  ***
+# *** IN PROGRESS ***
+# *** 2025-07-07 ***
+# 
+# Q: 月⺼
+# 
+# U+4EE4	令	^⿱⿵𠆢丶龴$(G[P][V][U][B])	^⿱⿵𠆢一龴$(H[M]TPV)	^⿱⿵𠆢一𰆊$(JK[S])
+# ⿱⿵𠆢丶龴一龴一𰆊
+# 
+# U+6BB3	殳	^⿱𠘧又$(GHTP[B])	^⿱几又$(JK)
+# 
+# 龜
+# 氐	⿱氏一
+# 
+# U+4E38	丸	^⿻九丶$(GJKPV)	^⿵九丶$(HT)
+# 
+# U+81FE	臾	^⿻臼𦥑人$(GHTKP)	^⿻𦥑人$(J)
+# U+26954	𦥔	^⿻臼丨$(G)	^⿻𦥑丨$(T)
+# 
+# U+81FF	臿	^⿶臼千$(GKP)	^⿶臼干$(HTJ)
+# U+8200	舀	^⿱爫臼$(GHTKP)	^⿱爪臼$(J)
+# 
+# U+81F4	致	^⿰至攵$(GJKPV)	^⿰至夂$(HT)	*U+81F4(HT)=U+26936(GV);U+81F4(GJKV)=U+26936(T)
+# U+26936	𦤶	^⿰至夂$(GV)	^⿰至攵$(T)	*U+26936(GV)=U+81F4(HT);U+26936(T)=U+81F4(GJKV)
+# 
+# 
+# U+83EF	華	^⿱艹{62}$(GHTJKPV)
+# U+6761	条	^⿱夂木$(GHTJKP)
+# 
+# Add CJK Compats
+# 
+# Keep (Z) as aids discoverability
+# Put (Y) first !!!
+# 
+# 36,412 Q sources added:
+# 	32,058 added unchecked to characters with only one glyph form
+# 	4,354 characters with multiple glyph forms to be checked (marked with '?')
+# 	Should be 36,422 (11 CJK comp. chars?)
+# 
+# Keep [..] virtual forms for radicals with no separately encoded forms, e.g.
+# U+7FBD	羽	^⿰习习$(GH[M]TJV[U][B])	^⿰⿹𠃌𰀪⿹𠃌𰀪$([J]KP[V][S])
+# U+8279	艹	^⿻一⿰丨丨$(GJ)	^⿰十十$(HTK)
+# U+8FB6	辶	^辶$(GHTJK)
+# 
+# 
+# Where one source ref only is anomalous ...
+# 
+# Remove some/most/all of the {n} refs where no longer required:
+# 
+# e.g. {13} => ㇯虍七 (⿸⿰丿⿱⺊乛七 for 虍 only)
+# 
 #	{1}	(F2A5 )	㇯舃臼	bottom of 廌焉舃	⿹⿺㇉一灬
 #	{2}	
 #	{3}	(F2A7 )	㇯夐𡕥	top of 夐	⿱⺈𠔿
@@ -22413,7 +22413,7 @@ U+38B9	㢹	^⿰弓辛$(K)
 U+38BA	㢺	^⿰弓妾$(GTQ)
 U+38BB	㢻	^⿰弓委$(GTQP)
 U+38BC	㢼	^⿰弓㡀$(GTQKP)
-U+38BD	㢽	^⿰弓弭$(GTQ)
+U+38BD	㢽	^⿰弭弓$(GTQ)
 U+38BE	㢾	^⿰弓⿱覀土$(G)	^⿰弓⿱西土$(T)	Q	^⿰弓垔$(Y)
 U+38BF	㢿	^⿰弓侯$(K)
 U+38C0	㣀	^⿰弓⿱十具$(GT)	^⿰弓眞$(J)	^⿰弓真$(Y)
@@ -31021,7 +31021,7 @@ U+20C96	𠲖	^⿰口衣$(GHV)
 U+20C97	𠲗	^⿰口䇂$(GTQ)
 U+20C98	𠲘	^⿱羊口$(GM)
 U+20C99	𠲙	^⿰口㞍$(GQ)
-U+20C9A	𠲚	^⿰口孖$(GQ)
+U+20C9A	𠲚	^⿲口孑孑$(GQ)
 U+20C9B	𠲛	^⿰口回$(G)
 U+20C9C	𠲜	^⿰口争$(G)	^⿰口爭$(HV)
 U+20C9D	𠲝	^⿰口対$(V)
@@ -41266,7 +41266,7 @@ U+2349B	𣒛	^⿱束木$(T)
 U+2349C	𣒜	^⿰木杊$(T)
 U+2349D	𣒝	^⿰木⿱⿻了⿰冫又一$(T)
 U+2349E	𣒞	^⿰木車$(T)
-U+2349F	𣒟	^⿰木𥎦$(T)
+U+2349F	𣒟	^⿰木⿸厂失$(T)
 U+234A0	𣒠	^⿰未曲$(TV)
 U+234A1	𣒡	^⿱杉木$(T)
 U+234A2	𣒢	^⿰木𦬑$(TV)
@@ -43524,7 +43524,7 @@ U+23D6D	𣵭	^⿰氵𡉚$(GQ)	*U+23D6D=U+23CEB(T)
 U+23D6E	𣵮	^⿰氵邦$(V)
 U+23D6F	𣵯	^⿱吹水$(V)
 U+23D70	𣵰	^⿰氵吝$(V)
-U+23D71	𣵱	^⿰氵抂$(GTQ)
+U+23D71	𣵱	^⿰氵𢪭$(GTQ)
 U+23D72	𣵲	^⿰氵伴$(V)
 U+23D73	𣵳	^⿱甬水$(T)
 U+23D74	𣵴	^⿰氵吟$(V)
@@ -50925,7 +50925,7 @@ U+25A56	𥩖	^⿰立卜$(GTQ)
 U+25A57	𥩗	^⿱立兀$(GTQ)
 U+25A58	𥩘	^⿰立⿹勹丶$(G)	^⿰立⿹勹一$(TQ)	^⿰立勺$(Y)
 U+25A59	𥩙	^⿰立巴$(GTQP)
-U+25A5A	𥩚	^⿰立𤣥$(G)
+U+25A5A	𥩚	^⿰立玄$(G)
 U+25A5B	𥩛	^⿰立文$(T)
 U+25A5C	𥩜	^⿰立片$(T)
 U+25A5D	𥩝	^⿱立手$(G)
@@ -65143,7 +65143,7 @@ U+291E0	𩇠	^⿰青盍$(GT)	^⿰靑盍$(Z)	Q
 U+291E1	𩇡	^⿰青莘$(T)	^⿰靑莘$(Z)
 U+291E2	𩇢	^⿰青掌$(V)	^⿰靑掌$(Z)
 U+291E3	𩇣	^⿰青瑟$(GT)	^⿰靑瑟$(P)	Q
-U+291E4	𩇤	^⿰青𡣍$(T)	^⿰靑𡣍$(Z)
+U+291E4	𩇤	^⿰青嬴$(T)	^⿰靑嬴$(Z)
 U+291E5	𩇥	^⿰青𫉬$(G)	^⿰靑𫉬$(Z)
 U+291E6	𩇦	^⿰⿰⿱三㇀丿⿰丨⿱三一$(TQ)
 U+291E7	𩇧	^𩇧$(GTQ)
@@ -71896,7 +71896,7 @@ U+2AC5D	𪱝	^⿱氶⺝$(GU)
 U+2AC5E	𪱞	^⿹戈⿱二⺝$(G)
 U+2AC5F	𪱟	^⿱班⺝$(V)
 U+2AC60	𪱠	^⿰月⿱灭又$(G)
-U+2AC61	𪱡	^⿰月佘$(V)	*Maybe a mistake for ^⿰月余$
+U+2AC61	𪱡	^⿰月余$(V)
 U+2AC62	𪱢	^⿰月𠛢$(G)
 U+2AC63	𪱣	^⿰月罔$(G)
 U+2AC64	𪱤	^⿰有我$(J)
@@ -76493,7 +76493,7 @@ U+2BE4D	𫹍	^⿰彳支$(T)
 U+2BE4E	𫹎	^⿰彳木$(G)
 U+2BE4F	𫹏	^⿰彳攴$(G)
 U+2BE50	𫹐	^⿰彳火$(G)
-U+2BE51	𫹑	^⿰彳刊$(T)
+U+2BE51	𫹑	^⿰彳刋$(T)
 U+2BE52	𫹒	^⿰彳吏$(G)
 U+2BE53	𫹓	^⿰彳羽$(J)
 U+2BE54	𫹔	^⿰彳⿱止口$(G)
@@ -78832,7 +78832,7 @@ U+2C770	𬝰	^⿱艹⿰⿱刃壬阝$(G)
 U+2C771	𬝱	^⿰弗英$(U)
 U+2C772	𬝲	^⿱艹娳$(T)
 U+2C773	𬝳	^⿱艹展$(T)
-U+2C774	𬝴	^⿱艹𮥷$(V)	*U+2C774(V) was ^⿱艹难$ before Unicode 14.0
+U+2C774	𬝴	^⿱艹𮥷$(V)	^⿱艹难$(G)	*U+2C774(V) was ^⿱艹难$ before Unicode 14.0
 U+2C775	𬝵	^⿱艹軟$(U)
 U+2C776	𬝶	^⿳艹巫日$(T)
 U+2C777	𬝷	^⿱艹⿱雨亐$(T)	^⿱艹雩$(Y)
@@ -79462,7 +79462,7 @@ U+2C9E6	𬧦	^⿰身典$(U)
 U+2C9E7	𬧧	^⿰身⿱艹⿰亻𠤎$(J)	^⿰身花$(Y)
 U+2C9E8	𬧨	^⿰身昆$(T)
 U+2C9E9	𬧩	^⿰身国$(G)
-U+2C9EA	𬧪	^⿰身𣏉$(T)
+U+2C9EA	𬧪	^⿰身⿱刅木$(T)
 U+2C9EB	𬧫	^⿰身⿱刍心$(U)	^⿰身急$(Z)
 U+2C9EC	𬧬	^⿰身益$(J)
 U+2C9ED	𬧭	^⿰身衰$(J)
@@ -82466,7 +82466,7 @@ U+2D5A1	𭖡	^⿱山克$(K)
 U+2D5A2	𭖢	^⿱山甫$(K)
 U+2D5A3	𭖣	^⿱山冏$(K)
 U+2D5A4	𭖤	^⿰山乕$(K)
-U+2D5A5	𭖥	^⿱山𡕙$(K)
+U+2D5A5	𭖥	^⿳山夂⿲丿二丨$(K)
 U+2D5A6	𭖦	^⿱山谷$(S)
 U+2D5A7	𭖧	^⿰山汪$(K)
 U+2D5A8	𭖨	^⿱山夋$(K)
@@ -90559,7 +90559,7 @@ U+306EB	𰛫	^⿰氵扸$(T)
 U+306EC	𰛬	^⿰氵𰅴$(U)
 U+306ED	𰛭	^⿰氵坒$(GU)
 U+306EE	𰛮	^⿰氵卤$(B)
-U+306EF	𰛯	^⿰氵禿$(K)	^⿰氵秃$(Z)
+U+306EF	𰛯	^⿰氵秃$(K)
 U+306F0	𰛰	^⿰氵佐$(K)
 U+306F1	𰛱	^⿰氵迁$(B)
 U+306F2	𰛲	^⿰氵佥$(B)
@@ -90691,7 +90691,7 @@ U+3076F	𰝯	^⿰氵謁$(G)
 U+30770	𰝰	^⿰氵⿱雨面$(K)
 U+30771	𰝱	^⿰流校$(G)
 U+30772	𰝲	^⿰氵⿱覀翔$(G)
-U+30773	𰝳	^⿰氵𠖥$(K)
+U+30773	𰝳	^⿰氵寵$(K)
 U+30774	𰝴	^⿰氵⿱宀翰$(K)
 U+30775	𰝵	^⿰淦⿱⿱艹𨾴又$(G)	^⿰淦⿱雚又$(Y)
 U+30776	𰝶	^⿰火了$(U)
@@ -90818,7 +90818,7 @@ U+307EE	𰟮	^⿱滿灬$(G)
 U+307EF	𰟯	^⿱炏𠖐$(G)
 U+307F0	𰟰	^⿰火奭$(K)
 U+307F1	𰟱	^⿱歐灬$(G)
-U+307F2	𰟲	^⿰火寬$(K)
+U+307F2	𰟲	^⿰火寛$(K)
 U+307F3	𰟳	^⿱誰灬$(S)
 U+307F4	𰟴	^⿰煮東$(G)
 U+307F5	𰟵	^⿰火默$(K)
@@ -92321,7 +92321,7 @@ U+30DCD	𰷍	^⿱𫻶貝$(B)
 U+30DCE	𰷎	^⿱殸貝$(G)
 U+30DCF	𰷏	^⿲貝至⿱上又$(G)
 U+30DD0	𰷐	^⿰𭦌貝$(G)
-U+30DD1	𰷑	^⿰貝䘮$(G)
+U+30DD1	𰷑	^⿰貝喪$(G)
 U+30DD2	𰷒	^⿰貴兵$(G)
 U+30DD3	𰷓	^⿰貴体$(G)
 U+30DD4	𰷔	^⿰介賣$(G)
@@ -101316,7 +101316,7 @@ U+330F1	𳃱	^⿰身大$(G)
 U+330F2	𳃲	^⿰身犬$(G)
 U+330F3	𳃳	^⿰身屯$(B)
 U+330F4	𳃴	^⿰身勾$(G)
-U+330F5	𳃵	^⿰身亞$(G)
+U+330F5	𳃵	^⿰身亚$(G)
 U+330F6	𳃶	^⿰身至$(K)
 U+330F7	𳃷	^⿰身多$(G)
 U+330F8	𳃸	^⿰身更$(G)
